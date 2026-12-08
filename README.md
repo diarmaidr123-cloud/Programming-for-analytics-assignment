@@ -25,6 +25,7 @@ Jupyter Notebook
 Pandas
 NumPy
 Matplotlib
+Seaborn
 
 Data Cleaning
 The dataset was prepared before analysis. This included:
